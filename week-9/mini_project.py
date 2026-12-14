@@ -57,9 +57,9 @@ for item in raw_countries:
 
 def display_country(country):
     print(
-        f'{country['name']} - Capital: {country['capital']}'
-        f'| Region: {country['region']}'
-        f'| Population: {country['population']:,}'
+        f"{country['name']} - Capital: {country['capital']}"
+        f"| Region: {country['region']}"
+        f"| Population: {country['population']:,}"
     )
 
 def search_countries(countries):
